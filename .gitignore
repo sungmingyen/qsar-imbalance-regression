@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Notebooks and local tools
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs and generated outputs
+logs/
+outputs/
+results/
+experiments/
+padeldescriptor_log/
+
+# Large generated data splits. Keep raw public data and documentation trackable.
+data/raw/*.csv
+data/splits_activity/**/*.csv
+data/splits_activity/**/*.parquet
+data/splits_activity/**/*.pkl
+data/splits_activity/**/*.joblib
+*.pkl
+*.joblib

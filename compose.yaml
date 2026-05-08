@@ -1,0 +1,7 @@
+services:
+  qsar:
+    build: .
+    image: qsar-imbalance-regression:latest
+    working_dir: /app
+    volumes:
+      - ./data:/app/data
